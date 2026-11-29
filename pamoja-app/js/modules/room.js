@@ -9,8 +9,8 @@
  */
 
 // ── Supabase credentials — replace these two lines ────────────────────────────
-const SUPABASE_URL      = "https://uemmlvcrtytwydafhctw.supabase.co/rest/v1/";
-const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVlbW1sdmNydHl0d3lkYWZoY3R3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU5MzE2MDgsImV4cCI6MjExMTUwNzYwOH0.rdonuKKzcvyFqDdAQKPcQ2Jp4CjL0XIpJe4D_d-2VR4";
+const SUPABASE_URL      = "https://pgdjoapjroqgnxzcwzmg.supabase.co/rest/v1/";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBnZGpvYXBqcm9xZ254emN3em1nIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4MTc2OTMsImV4cCI6MjExMTM5MzY5M30.WfrUnvLOkqnM7gZ_HG1dtFXhfhxxWufI3X_xNbQqPyw";
 
 // ── Lazy Supabase client ───────────────────────────────────────────────────────
 let _supabase = null;
