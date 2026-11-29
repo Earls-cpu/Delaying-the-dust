@@ -1,4 +1,0 @@
-# Static site: plain HTML/CSS/ES modules in pamoja-app/, no build step needed.
-[build]
-  publish = "pamoja-app"
-  command = ""
