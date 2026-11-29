@@ -23,7 +23,15 @@ async function getClient() {
   const { createClient } = await import(
     "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm"
   );
-  _supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+    _supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+    realtime: {
+      params: { eventsPerSecond: 10 },
+      timeout: 30000,
+    },
+    global: {
+      headers: { "X-Client-Info": "delaying-the-dust" },
+    },
+  });
   return _supabase;
 }
 
